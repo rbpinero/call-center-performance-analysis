@@ -87,8 +87,8 @@ The dashboard supports operations leaders in:
 
 | Resource | Description |
 | :--- | :--- |
-| 📊 [Power BI Dashboard)](Exam_PBI_Pinero.pbix) | Interactive data model, Power Query transformations, DAX measures and report visuals |
-| 📁 [Raw Datasets)](datasets/) | Annual call logs (2018–2021), call charges and lookup tables |
+| 📊 [Power BI Dashboard](Exam_PBI_Pinero.pbix) | Interactive data model, Power Query transformations, DAX measures and report visuals |
+| 📁 [Raw Datasets](datasets/) | Annual call logs (2018–2021), call charges and lookup tables |
 | 🖼️ Screenshots | Data model, DAX measures list and executive dashboard preview shown below |
 
 ## Data Model & DAX Preview
