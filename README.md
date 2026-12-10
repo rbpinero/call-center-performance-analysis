@@ -94,7 +94,7 @@ The dashboard supports operations leaders in:
 
 | Star Schema Data Model | Custom DAX Measures |
 | :---: | :---: |
-| ![Data Model](screenshots/data_model.png) | ![Measures Table](screenshots/dax_measures.png) |
+| ![Data Model](screenshots/model_architecture.png) | ![Measures Table](screenshots/data_table.png) |
 
 ## Dashboard Preview
 
@@ -102,4 +102,4 @@ The dashboard supports operations leaders in:
 
 ---
 
-📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/rociobpinero/) | Explore more projects on my [GitHub Profile](https://github.com/tu-usuario)
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/rociobpinero/) | Explore more projects on my [GitHub Profile](https://github.com/rbpinero)
